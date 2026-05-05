@@ -1,0 +1,5 @@
+set_wallpaper = false
+
+wallpaper_dir = "~/.config/Wallpapers/"
+
+post_command = "~/.config/awww/wallpaper_update.sh"
